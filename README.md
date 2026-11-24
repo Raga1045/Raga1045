@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Kalluri Raga Hasini</h1>
-<h3 align="center">A passionate frontend developer from IIIT Gwalior</h3>
+<h3 align="center">A passionate fullstack developer from IIIT Gwalior</h3>
 
 - 🔭 I’m currently working on **full-stack web development projects using React and Node.js**
 
