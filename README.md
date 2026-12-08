@@ -143,18 +143,29 @@ Travel Planning and Companion Management Application
 
 ---
 
-## 🌱 Achievements
 
-- **GirlScript Summer of Code (GSSoC)**
-  - Selected as an Open Source Developer.
-  - Successfully contributed **5 merged pull requests**.
-  - Worked on frontend enhancements, UI improvements, and bug fixes across multiple projects.
+## 🏆 Achievements
 
-- **SheFi Season 14 Scholar**
-  - Selected as a scholar for the SheFi Season 14 program.
+- **Myntra WeForShe HackerRamp 2026**
+  - Secured a **Top 100 position among 2,000+ teams nationwide**.
+  - Demonstrated full-stack development skills, technical problem-solving, and innovation through the national-level hackathon.
 
-- **Academic Performance**
-  - Maintaining a strong academic record at IIIT Gwalior.
+- **Competitive Programming & Problem Solving**
+  - Achieved a **1700+ LeetCode rating**, placing among the **Top 14% globally**.
+  - Solved **700+ Data Structures and Algorithms problems** across coding platforms.
+  - Continuously strengthening algorithmic thinking, optimization, and problem-solving skills.
+
+- **Google Big Code Challenge**
+  - Ranked among the **Top 1,500 participants nationwide** in the Google Big Code Challenge.
+
+- **SheFi Scholarship – Season 14**
+  - Awarded the **SheFi Season 14 Scholarship** in recognition of technical merit and potential.
+  - Selected to participate in a learning community focused on technology and emerging innovations.
+
+- **Academic Excellence**
+  - Maintaining a **CGPA of 8.63** in B.Tech Computer Science and Engineering at ABV-IIITM Gwalior.
+
+
 
 ---
 
