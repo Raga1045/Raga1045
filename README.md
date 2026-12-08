@@ -65,7 +65,7 @@ Open to open-source contributions, collaborative projects, and opportunities to 
 ### DevOps & Development Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,Jupyter " />
 </p>
 
 ### 🤖 Generative AI & AI/ML
