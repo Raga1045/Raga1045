@@ -31,9 +31,6 @@ I am continuously strengthening my problem-solving skills and core Computer Scie
   <a href="https://www.linkedin.com/in/raga-hasini-kalluri-628247314/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"/>
   </a>
-  <a href="https://leetcode.com/u/Raga_hasini/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" height="40" alt="LeetCode"/>
-  </a>
 </p>
 
 **Currently interested in:** Software Development Engineering internships, full-stack development, backend engineering, and AI-powered applications.
