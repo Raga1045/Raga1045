@@ -1,99 +1,184 @@
 
 # Hi 👋, I'm Kalluri Raga Hasini
 
-### Software Developer | Full-Stack Developer | Open Source Contributor
+*Software Developer | Full-Stack Developer | Open Source Contributor*
 
-🎓 B.Tech Computer Science and Engineering student at **ABV-IIITM Gwalior (2024–2028)**.
-
-I enjoy building practical applications, exploring new technologies, and solving problems through code. I'm passionate about software development, full-stack engineering, and exploring AI/ML.
-
-- 🔭 Currently building full-stack applications and exploring AI-powered solutions.
-- 🌱 Learning advanced backend development, system design, and AI/ML.
-- 💻 Interested in Software Development Engineering and scalable web applications.
-- 👩‍💻 Open Source Contributor at **GirlScript Summer of Code (GSSoC)**.
-- 🤝 Interested in collaborating on meaningful open-source projects.
-- 📫 Reach me at **[ragahasini.1011@gmail.com](mailto:ragahasini.1011@gmail.com)**
+*Computer Science Undergraduate @ Atal Bihari Vajpayee Indian Institute of Information Technology and Management, Gwalior.*
 
 ---
 
-## 🌐 Connect With Me
+## Summary
+
+I am a Computer Science undergraduate at **IIIT Gwalior (2024–2028)**, passionate about building practical software applications and exploring technologies that solve real-world problems.
+
+My interests lie in **Software Development Engineering, Full-Stack Development, Backend Engineering, and AI/ML**. I enjoy developing web applications, designing application workflows, working with databases, and exploring secure and scalable software solutions.
+
+I have hands-on experience working with **React, Node.js, Express.js, MongoDB, and SQL**, along with experience contributing to open-source projects through **GirlScript Summer of Code (GSSoC)**.
+
+I am continuously strengthening my problem-solving skills and core Computer Science fundamentals while exploring opportunities to build impactful software.
+
+---
+
+## Connect
 
 <p align="left">
-<a href="https://github.com/Raga1045">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/raga-hasini-kalluri-628247314/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://leetcode.com/u/Raga_hasini/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-</a>
+  <a href="mailto:ragahasini.1011@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Gmail"/>
+  </a>
+  <a href="https://github.com/Raga1045" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/raga-hasini-kalluri-628247314/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"/>
+  </a>
+  <a href="https://leetcode.com/u/Raga_hasini/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" height="40" alt="LeetCode"/>
+  </a>
 </p>
+
+**Currently interested in:** Software Development Engineering internships, full-stack development, backend engineering, and AI-powered applications.
+
+Open to open-source contributions, collaborative projects, and opportunities to learn and build.
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,python" alt="Programming Languages"/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js" />
 </p>
 
-### Frontend Development
+### Backend & Frontend
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs" alt="Frontend Technologies"/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express" />
 </p>
 
-### Backend & Databases
+### Databases & Caching
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,flask,fastapi" alt="Backend and Databases"/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
 
-### Tools & Technologies
+### DevOps & Development Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Tools"/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
+
+### 🤖 Generative AI & AI/ML
+
+<p align="left">
+  <img height="40" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img height="40" src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img height="40" src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+</p>
+
+Interested in exploring AI/ML applications, intelligent systems, and trustworthy AI.
+
+### 🔐 Authentication & Security
+
+<p align="left">
+  <img height="40" src="https://img.shields.io/badge/AES--GCM-2C3E50?style=for-the-badge"/>
+  <img height="40" src="https://img.shields.io/badge/RSA--OAEP-34495E?style=for-the-badge"/>
+  <img height="40" src="https://img.shields.io/badge/HTTPS-2E8B57?style=for-the-badge"/>
+</p>
+
+Explored encryption and secure peer-to-peer communication through my PeerVault project.
+
+---
+
+## Computer Science Fundamentals
+
+- **Data Structures & Algorithms**
+- **Object-Oriented Programming**
+- **Database Management Systems**
+- **Operating Systems**
+- **Computer Networks**
+- **Software Engineering**
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Tech Stack |
-|---|---|---|
-| **Cineverse** | Movie ticket booking application | React, Node.js, Express, MongoDB |
-| **PackShield** | AI-based package defect detection system | Python, Flask, React, Deep Learning |
-| **TravelEase** | Travel planning and companion management application | React, MySQL |
-| **PeerVault** | Encrypted peer-to-peer file sharing application | React, Node.js, WebRTC, Socket.IO |
+### PeerVault
+Encrypted Peer-to-Peer File Sharing Application
+
+- Built a secure peer-to-peer file-sharing application.
+- Implemented RSA-OAEP and AES-GCM encryption for secure file transfer.
+- Used WebRTC and Socket.IO for peer communication.
+- Integrated QR-based sharing links.
+
+**Tech Stack:** React, Node.js, Socket.IO, WebRTC, RSA-OAEP, AES-GCM
+
+### PackShield
+Safe and Explainable AI for Automated Package Defect Inspection
+
+- Developed an AI-based package defect detection application.
+- Worked on image classification using ResNet-34.
+- Built a Flask-based backend and React frontend.
+- Explored trustworthy AI concepts for explainable defect inspection.
+
+**Tech Stack:** Python, Flask, React, Deep Learning
+
+### Cineverse
+Movie Ticket Booking Application
+
+- Developed a full-stack movie ticket booking application.
+- Built frontend components and backend APIs.
+- Integrated MongoDB for application data management.
+
+**Tech Stack:** React, Node.js, Express.js, MongoDB
+
+### TravelEase
+Travel Planning and Companion Management Application
+
+- Developed a travel management application as part of a team project.
+- Worked on the frontend and database integration.
+- Designed application workflows for travelers, companions, and administrators.
+
+**Tech Stack:** React, MySQL
 
 ---
 
-## 🌱 Open Source Contributions
+## 🌱 Achievements
 
-**GirlScript Summer of Code (GSSoC) | Open Source Developer**
+- **GirlScript Summer of Code (GSSoC)**
+  - Selected as an Open Source Developer.
+  - Successfully contributed **5 merged pull requests**.
+  - Worked on frontend enhancements, UI improvements, and bug fixes across multiple projects.
 
-- Contributed to multiple open-source projects.
-- Worked on frontend improvements, UI enhancements, and bug fixes.
-- Successfully merged **5 pull requests**.
+- **SheFi Season 14 Scholar**
+  - Selected as a scholar for the SheFi Season 14 program.
+
+- **Academic Performance**
+  - Maintaining a strong academic record at IIIT Gwalior.
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Raga1045&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raga1045&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Raga1045&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raga1045&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=Raga1045&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=Raga1045&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Raga1045&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Raga1045&style=for-the-badge&color=blueviolet" alt="Profile Views"/>
 </p>
 
 ---
 
 <p align="center">
-<i>Always learning, building, and growing one commit at a time! 🚀</i>
+  <i>Building, learning, and improving every day. 🚀</i>
 </p>
